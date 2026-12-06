@@ -1,0 +1,16 @@
+/target
+**/*.rs.bk
+/windows/bin/*.exe
+/windows/bin/*.dll
+/windows/bin/.download-*
+/windows/bin/D3D12/
+/windows/bin/dlss/
+/windows/bin/fsr/
+/windows/bin/shader-replace/
+/windows/bin/SDL3-LICENSE.txt
+/windows/cache/
+/windows/data/
+/windows/game-dir.txt
+/windows/logs/
+/windows/mods/
+
